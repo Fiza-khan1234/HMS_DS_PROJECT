@@ -2,9 +2,6 @@
 HOSPITAL MANAGEMENT SYSTEM (HMS)
 Data Structures Project
 
-Name     : Abubakar
-Roll No. : BSE-23F-269
-
 Concepts used (all written from scratch):
     1. Array         -> stores patient records, always sorted by patient ID
     2. Binary Search -> finds a patient in the sorted array by ID
