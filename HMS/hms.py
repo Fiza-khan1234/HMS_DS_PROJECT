@@ -1,6 +1,9 @@
 """
 HOSPITAL MANAGEMENT SYSTEM (HMS)
 Data Structures Project
+Fiza Khan (BSE-25F-647)
+Sheikh Muhammad Saad(BSE-25F-642)
+Muhammad Hafeez(BSE-23F-209)
 
 Concepts used (all written from scratch):
     1. Array         -> stores patient records, always sorted by patient ID
